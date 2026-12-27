@@ -1,5 +1,5 @@
 {
-  "_comment": "よりみちの一覧（マイクラAIコース第2章「AIワールドで学ぶ」の中で取り組む）。トップページ（マイクラAIコース・よりみちセクション）と yorimichi/index.html がこのファイルを読んで表示する。追加手順は yorimichi/README.md を参照。パスはすべて docs/ からの相対パスで書く。",
+  "_comment": "よりみちの一覧（マイクラAIコース第2章「WorldCraft AI の世界で学ぶ」の中で取り組む）。トップページ（マイクラAIコース・よりみちセクション）と yorimichi/index.html がこのファイルを読んで表示する。追加手順は yorimichi/README.md を参照。パスはすべて docs/ からの相対パスで書く。",
   "items": [
     {
       "id": "redstone",
